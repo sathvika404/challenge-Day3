@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 1rem; text-align: center;color:hsl(227, 75%, 14%) }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body><main>
+
+  <div class="searchbar">
+    <h2>Extensions</h2>
+   <button id="theme-toggle"  onclick="toggleTheme()"><img id="theme" src="./assets/images/icon-sun.svg"></button> 
+ </div><div class="heading">
+  <h1>Extensions  List</h1>
+
+  <div class="button-group"><button class="buttons" class="all-button" onclick="filterExtensions('all')" type="button">All</button>
+  <button class="buttons" class="active-button" onclick="filterExtensions('active')" type="button">Active</button>
+  <button class="buttons" class="inactive-button" onclick="filterExtensions('inactive')" type="button">Inactive</button></div>
+</div>
+  <!-- If you plan to use the JSON file to populate the data dynamically, you can delete the content below -->
+   <div class="card1 extensions-list container">
+<div class="dev1 extension-card" data-status="active">
+  <div class="top"><img  class="logos" src="./assets/images/logo-devlens.svg">
+ <h1 class="name"> DevLens</h1></div>
+  <p class="paras">Quickly inspect page layouts and visualize element boundaries.</p>
+  <button type="button" class="remove-btn" >Remove</button>
+</div><div class="dev1 extension-card" data-status="inactive">
+    <div class="top"><img  class="logos" src="./assets/images/logo-style-spy.svg">
+
+  <h1 class="name">StyleSpy</h1></div>
+   <p class="paras">Instantly analyze and copy CSS from any webpage element.</p>
+  <button type="button" class="remove-btn" > Remove</button>
+</div><div class="dev1 extension-card" data-status="inactive">
+      <div class="top"><img  class="logos" src="./assets/images/logo-speed-boost.svg">
+
+ <h1 class="name"> SpeedBoost</h1></div>
+  <p class="paras">Optimizes browser resource usage to accelerate page loading.</p> 
+ <button type="button" class="remove-btn" > Remove</button>
+</div><div class="dev1 extension-card" data-status="active">
+        <div class="top"><img  class="logos" src="./assets/images/logo-json-wizard.svg">
+
+   <h1 class="name">JSONWizard</h1></div> 
+ <p class="paras">Formats, validates, and prettifies JSON responses in-browser.</p> 
+ <button type="button" class="remove-btn" > Remove</button></div>
+<div class="dev1 extension-card" data-status="active">
+          <div class="top"><img  class="logos" src="./assets/images/logo-tab-master-pro.svg">
+
+ <h1 class="name">  TabMaster Pro</h1></div>
+ <p class="paras"> Organizes browser tabs into groups and sessions.</p>
+  <button type="button" class="remove-btn" > Remove</button></div>
+<div class="dev1 extension-card" data-status="inactive">
+          <div class="top"><img  class="logos" src="./assets/images/logo-viewport-buddy.svg">
+
+ <h1 class="name">  ViewportBuddy</h1></div>
+ <p class="paras"> Simulates various screen resolutions directly  in browser.</p>
+  <button type="button" class="remove-btn" > Remove</button></div>
+<div class="dev1 extension-card" data-status="active">
+            <div class="top"><img  class="logos" src="./assets/images/logo-markup-notes.svg">
+
+   <h1 class="name">Markup Notes</h1></div>
+  <p class="paras">Enables annotation and  webpages for collaborative debugging.</p>
+  <button type="button" class="remove-btn" >Remove</button></div>
+<div class="dev1 extension-card" data-status="inactive">
+            <div class="top"><img  class="logos" src="./assets/images/logo-grid-guides.svg">
+
+  <h1 class="name">GridGuides</h1></div>
+  <p class="paras">Overlay customizable grids and alignment guides on any webpage.</p>
+ <button type="button" class="remove-btn" > Remove</button></div>
+<div class="dev1 extension-card" data-status="active">
+            <div class="top"><img  class="logos" src="./assets/images/logo-palette-picker.svg">
+
+  <h1 class="name">Palette Picker</h1></div>
+ <p class="paras"> Instantly extracts color palettes from any webpage.</p>
+  <button type="button" class="remove-btn" >Remove</button></div>
+<div class="dev1 extension-card" data-status="active">
+              <div class="top"><img  class="logos" src="./assets/images/logo-link-checker.svg">
+  <h1 class="name">LinkChecker</h1></div>
+  <p class="paras">Scans and highlights broken links on any page.</p>
+   <button type="button" class="remove-btn" >Remove</button>
+</div><div class="dev1 extension-card" data-status="inactive">
+                <div class="top"><img  class="logos" src="./assets/images/logo-dom-snapshot.svg">
+
+   <h1 class="name"> DOM Snapshot</h1></div>
+  <p class="paras">Capture and export DOM structures quickly.</p>
+  <button type="button" class="remove-btn" >Remove</button>
+</div><div class="dev1 extension-card" data-status="active">
+                  <div class="top"><img  class="logos" src="./assets/images/logo-console-plus.svg">
+
+  <h1 class="name">ConsolePlus</h1></div>
+  <p class="paras"> Enhanced developer console with advanced filtering and logging.</p>
+  <button type="button" class="remove-btn" >Remove</button></div></div>
+</main>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Avuluri Sathvika</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

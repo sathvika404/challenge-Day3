@@ -1,0 +1,335 @@
+*{
+    font-size: 25px;
+    color:hsl(217, 61%, 90%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+main {
+  width: 95%;
+  max-width: 1200px;
+  margin: 2% auto;
+  background-color: hsl(227, 75%, 14%);
+  padding: 2rem 1rem;
+  border-radius: 12px;
+ 
+}
+.searchbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%; 
+  background-color: hsl(225, 23%, 24%);
+  border-radius: 10px;
+  margin-left:10%;
+  margin-right: 10%;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+   padding: 0.3rem 0.8rem;
+  font-size: 0.9rem; 
+  
+}
+@media (max-width: 480px) {
+  .searchbar {
+    flex-direction: column;
+    align-items: stretch;
+    width: 70%;
+      
+    overflow: hidden;
+  }
+
+  .searchbar img {
+    align-self: flex-end;
+  }
+
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .buttons {
+    width: 700%;
+    text-align: center;
+  }
+}
+
+
+
+#theme-toggle{
+    width:40px;
+    height:30px;
+padding: 0;
+border: none;
+background-color: transparent;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.light-mode main{
+ 
+    background-color:aliceblue;
+}
+.light-mode .searchbar{
+    background-color:white ;
+    
+}
+.light-mode .searchbar h2{
+        color: hsl(227, 75%, 14%);
+
+
+}
+.light-mode .heading h1{
+        color: hsl(227, 75%, 14%);
+
+
+}
+.light-mode .searchbar img{
+    background-color: aliceblue;
+    color: hsl(227, 75%, 14%);
+}
+.searchbar img{
+    
+    width:40px;
+    height:30px;
+    padding:5px;
+    color:hsl(200, 60%, 99%);
+   background-color: hsl(226, 25%, 17%);
+      align-items:end;
+      border-radius: 5px;
+      margin-right: 5px;
+
+}
+.searchbar h2{
+    padding-left:5%;
+}
+.heading{
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 200;
+    font-size: 1em;
+
+}
+.button-group{
+    display: flex;
+    gap:10px;
+}
+.buttons {
+  padding: 0.4rem 0.8rem;
+  background-color: hsl(226, 25%, 17%);
+  border: 1px solid white;
+  border-radius: 40px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  width: auto;
+  white-space: nowrap;
+  transition: 0.3s ease-in-out;
+   /* prevent text wrap */
+}
+.button-group {
+   display: flex;
+  flex-direction: row; /* always stay in one line */
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+.light-mode .buttons{
+    background-color:white;
+    color:hsl(227, 75%, 14%);
+    font-weight: 600;
+}
+.light-mode .buttons:hover{
+        background-color: hsl(3, 77%, 44%);
+    color:white ;
+
+
+}
+.buttons:hover{
+    background-color: hsl(3, 77%, 44%);
+    color:hsl(227, 75%, 14%) ;
+   font-weight: 600;
+   transition: 0.3sec ease-in-out;
+}
+.logos{
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 10px; 
+}
+.dev1 {
+  width: 100%;
+  height: auto;
+  min-height: 200px;
+  background-color: hsl(226, 25%, 17%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px;
+  gap: 10px;
+  margin-top: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.light-mode .dev1{
+        background-color:white;
+
+}
+.light-mode .dev1 p{
+            color:hsl(226, 25%, 17%);
+            font-weight: 400;
+
+}
+.light-mode .dev1 h1{
+            color:hsl(226, 25%, 17%);
+            font-weight: 600;
+
+}
+.light-mode .dev1 button{
+    background-color: white;
+            color:hsl(226, 25%, 17%);
+            border: 0.005px solid hsl(226, 11%, 37%);
+            border-radius: 16px;
+            padding:5px;
+            font-weight: 500;
+
+}
+.name{
+    margin-left: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    color:white;
+}
+.top {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* spacing between logo and name */
+}
+
+.paras{
+    font-size: 0.75rem;
+  color: hsl(0, 0%, 93%);
+  margin: 10px 0;
+
+}
+.remove-btn {
+  align-self: flex-start; /* align button to the left of the flex container */
+  background-color: hsl(226, 25%, 17%);
+  border: 0.05em solid white;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  padding:8px;
+  font-weight: 600;
+}.remove-btn:hover{
+     background-color: hsl(3, 77%, 44%);
+    color:hsl(227, 75%, 14%) ;
+   font-weight: 600;
+   padding:8px;
+   transition: 0.3s ease-in-out;
+}.light-mode .remove-btn{
+     background-color:white;
+    color:hsl(227, 75%, 14%);
+    font-weight: 600;
+     padding:8px;
+}.light-mode .remove-btn:hover{
+    background-color: hsl(3, 77%, 44%);
+    color:white ;
+}
+.card1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+@media (max-width: 1024px) {
+  .dev1 {
+    flex: 0 0 calc(50% - 1.5rem); /* 2 per row */
+  }
+}
+
+@media (max-width: 768px) {
+  .dev1 {
+    flex: 0 0 100%; /* 1 per row */
+  }
+}
+
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+
+}
+@media (max-width: 480px) {
+  .searchbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+   
+  } .heading  h1{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+   margin-left: 4%;
+  }
+
+  .button-group {
+    flex-direction: row !important;  /* force horizontal */
+    flex-wrap: nowrap;               /* don't allow wrapping */
+    overflow-x: auto;                /* horizontal scroll if needed */
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    padding:1%;
+  }
+
+  .buttons {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    width: auto;
+  }
+   body, html {
+     margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: hsl(227, 75%, 14%);
+  }
+
+  main {
+    margin: 0;
+    padding: 5% !important;
+   
+  }
+}
+@media (max-width: 350px) {
+  .buttons {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+  }
+  html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: hsl(227, 75%, 14%); /* set your default bg color here */
+}
+
+}
+
+
+
+
